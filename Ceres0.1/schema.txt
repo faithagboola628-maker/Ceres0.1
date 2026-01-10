@@ -1,0 +1,93 @@
+RecipeApp/
+├── RecipeApp/
+│   ├── App/
+│   │   ├── RecipeAppApp.swift                    // Main app entry point
+│   │   └── ContentView.swift                     // Tab view container
+│   │
+│   ├── Models/
+│   │   ├── Recipe.swift                          // Recipe model
+│   │   ├── NutritionInfo.swift                   // Nutrition data model
+│   │   ├── User.swift                            // User model
+│   │   ├── MealPlan.swift                        // Meal plan model
+│   │   ├── GroceryItem.swift                     // Grocery item model
+│   │   ├── InventoryItem.swift                   // Inventory item model
+│   │   ├── DietaryRestriction.swift              // Dietary restrictions enum
+│   │   └── ParsedRecipeData.swift                // For scanner/importer (move from views)
+│   │
+│   ├── ViewModels/
+│   │   └── RecipeStore.swift                     // Main data store (ObservableObject)
+│   │
+│   ├── Services/
+│   │   └── WebRecipeImporter.swift               // Web scraping service
+│   │
+│   ├── Views/
+│   │   ├── Home/
+│   │   │   └── HomeView.swift                    // Home screen
+│   │   │
+│   │   ├── Recipe/
+│   │   │   ├── RecipeDetailView.swift            // Recipe detail/view
+│   │   │   ├── RecipeCard.swift                  // Recipe card component
+│   │   │   ├── AddRecipeView.swift               // Manual recipe creation
+│   │   │   ├── EditRecipeView.swift              // Edit existing recipe
+│   │   │   ├── RecipeScannerView.swift           // Camera/photo scanning
+│   │   │   ├── ScannedRecipeEditorView.swift     // Review scanned recipe
+│   │   │   └── ImagePicker.swift                 // Camera/photo picker utility
+│   │   │
+│   │   ├── Search/
+│   │   │   ├── SearchView.swift                  // Recipe search screen
+│   │   │   ├── FilterView.swift                  // Dietary filter sheet
+│   │   │   └── FilterChip.swift                  // Filter tag component
+│   │   │
+│   │   ├── MealPlan/
+│   │   │   ├── MealPlanView.swift                // Meal plans list
+│   │   │   ├── MealPlanDetailView.swift          // View single meal plan
+│   │   │   ├── MealPlanCalendarView.swift        // Calendar layout toggle
+│   │   │   ├── CalendarLayoutView.swift          // Calendar day cards
+│   │   │   ├── CalendarDayCard.swift             // Single day card
+│   │   │   ├── MealItemView.swift                // Meal in calendar
+│   │   │   ├── ListLayoutView.swift              // List view of meals
+│   │   │   ├── ManualMealPlanView.swift          // Create manual plan
+│   │   │   ├── DayMealCard.swift                 // Day card in creator
+│   │   │   ├── RecipeSelectorView.swift          // Select recipes for day
+│   │   │   ├── AIMealPlanGeneratorView.swift     // AI plan generator
+│   │   │   └── MealPlanRowView.swift             // Meal plan list item
+│   │   │
+│   │   ├── Grocery/
+│   │   │   ├── GroceryListView.swift             // Grocery list screen
+│   │   │   ├── GroceryItemRow.swift              // Single grocery item
+│   │   │   └── AddGroceryItemView.swift          // Add item manually
+│   │   │
+│   │   ├── Inventory/
+│   │   │   ├── InventoryView.swift               // Inventory management
+│   │   │   ├── InventoryItemRow.swift            // Single inventory item
+│   │   │   └── AddInventoryItemView.swift        // Add item manually
+│   │   │
+│   │   ├── Social/
+│   │   │   └── FriendsView.swift                 // Friends/social (placeholder)
+│   │   │
+│   │   ├── Scanner/
+│   │   │   └── URLImportView.swift               // Web URL importer UI
+│   │   │
+│   │   └── Components/
+│   │       ├── SectionHeader.swift               // Reusable section header
+│   │       ├── NutritionItem.swift               // Nutrition display component
+│   │       ├── QuickActionCard.swift             // Home screen action cards
+│   │       ├── TagBadge.swift                    // Tag chip component
+│   │       ├── TagSelectionView.swift            // Tag picker sheet
+│   │       └── ScanOptionButton.swift            // Scanner option button
+│   │
+│   ├── Utilities/
+│   │   ├── Extensions/
+│   │   │   ├── View+Extensions.swift             // SwiftUI view extensions (future)
+│   │   │   └── Date+Extensions.swift             // Date utilities (future)
+│   │   └── Constants.swift                       // App constants (future)
+│   │
+│   └── Resources/
+│       ├── Assets.xcassets                       // Images, colors, icons
+│       ├── Info.plist                            // App configuration
+│       └── LaunchScreen.storyboard               // Launch screen (if needed)
+│
+└── RecipeAppTests/                               // Unit tests (future)
+    ├── ModelTests/
+    ├── ViewModelTests/
+    └── ServiceTests/
